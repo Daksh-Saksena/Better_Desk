@@ -7,11 +7,11 @@ A workbench that can **see**, **understand** and **physically interact** with ev
 
 ## What is BetterDesk?
 
-BetterDesk is an interactive workbench designed to make building electronics, robotics, hardware projects, art, etc much easier and more importantly COOLER!
+BetterDesk is an interactive workbench designed to make building electronics, robotics, hardware projects, art, etc much easier and more importantly COOLER! ( i mean now there are some boring industrial applications if u scale it up but ehhh)
 
-Instead of just sitting there like a normal desk, BetterDesk knows whats on your workspace using multiple cameras and computer vision. It can identify components, answer questions, guide you through builds, organize your parts and even **move objects around the desk itself** using a custom built programmable motion surface.
+Instead of just sitting there like a normal desk, BetterDesk knows whats on your workspace using multiple cameras and computer vision. It can identify components, answer questions, guide you through builds, organize your parts and **move objects around the desk itself** using a custom built programmable motion surface.
 
-Its like a mix between an electronics workbench, an AI assistant like clawdbot, a giant programmable trackpad, and a pick and place machine but with conveyer built technology for real world objects.
+Its a mix between an electronics workbench, an AI assistant like clawdbot (but tuffer) , a giant programmable trackpad, and a pnp machine but with conveyer built technology for real world objects.
 
 I KNOW IT SOUNDS CONFUSING BUT TRUST ME you'll understand.
 
@@ -28,7 +28,7 @@ SO after not watching the iron man movie but instead watching a yt short summary
 **What if the desk could become jarvis?** 
 not that the desk would start flying or whatever jarvis does. But what if it could see what you're building , help you by showing instructions ON the desk itself and move components for you. 
 
-Instead of opening another browser tab, the desk should know what you're building, point at the correct components, organize everything automatically and even move parts around for you.
+Instead of opening a krillion browser tabs, the desk should know what you're building, point at the correct components, organize everything automatically and move parts around for you.
 
 ---
 
@@ -54,7 +54,13 @@ Light from the LED passes through a condenser lens, then through the tablet LCD,
 
 ### 3. The Desk:
 
-The desk movement system is one of the most complex parts of this project. It uses a grid of x and y rods moving with a suspended ball between them. A piston below the ball controls whether it touches the x rod on top or the y rod below. Each piston system is controlled in a sort of coordinate grid, in a grid formed by 10 x and 10 y pressure pipes running below the whole rod system. Suppose at a point, the system gets a positive pressure from the x pressure pipe and a positive pressure from the y pressure pipe. Then the ball moves up. If both pipes have negative pressure, the ball moves down. If both are opposite [like on positive and one negative], the ball stays stationary. The pressure in the pressure pipes are controlled by pumps, which are controlled by an ESP32. The ESP32 also controls the NEMA17 motors, which move the rods. There are a total 100 ball units, forming a grid of 10x10
+The desk movement system is THE Most complex part of this project. It uses a 10x10 grid of pp balls. Each ball sits inside an acrylic tube housing and is controlled by a pneumatic cylinder underneath it, which moves it up n down to engage with the drive rods.
+
+Each cell has rods arranged around the ball, made from 6mm mild steel. These are arranged in opposing pairs, with one rod in each pair being motor driven and the other rotating freely on a bearing. They pinch the ball between them to provide enough friction to transfer motion. The motors rotate the rods, allowing the balls to move objects across the desk.
+
+The vertical movement of each ball is controlled using a pneumatic xy grid. There are 10 X and 10 Y  pipes running underneath the rod system. At each intersection, the pressure combination controls the pneumatic cylinder, ie when both directions have the same pressure state, the ball moves up or down, while opp pressure states keep it stationary.
+
+The entire 10x10 mechanism is supported by a  HUGE AND STRONG  10x10 mm aluminium extrusion frame (it costs so much 😭😭😭😭😭) .  The extrusions provide support for EVERYTHING and probably can support the weight of eshant and arpith combined.
 
 ---
 
@@ -66,7 +72,9 @@ Ok so for some basic controls like controlling volume and switching between mode
 ---
 
 # How to assemble?
-First, build the main frame according to the CAD and assemble ONE mechanical cell with the ball, spring, 3D printed parts, tubing and rods. Test that the rod spins properly, the ball moves and the spring returns everything to its original position before building all 100 cells, otherwise ull be left with 100 not working ones so dont slime me out. Then install the NEMA motors, 28BYJ-48 motors, drivers, pumps, pipes and pressure sensors according to the wiring diagram and make sure all the connections are secure. Set up the cameras with ArUco markers for calibration (u can use any 2 cameras, i used an ipad and a phone) , YOLOv11 for object detection and the rest of the software from the repo so we can track objects and project boxes, arrows and instructions onto the workspace. The projector uses a 50W COB LED, condenser lens, tablet LCD, collector lens and projector lens, so cooling is VERY important unless u wanna taste some tasty melted plastic. Add the Arduino Uno touchscreen control panel and use PLA coated with UV resin for airtight parts, but test that idea on a small part first because if it doesn't work CHANGE the resin or the UV light, cus its VERY VERY necessary its airtight. Once everything works individually, connect the full system, calibrate the workspace and test the entire 10x10 grid. There u have it! 
+
+1. build the main frame acc to CAD using 10x10 aluminium Tslot extrusions and Ljoints. (good luck screwing in like 8000 screws!!) Assemble 1 cell with its 1 ball, 1 spring, pneumatic cylinder, acrylic housing, 3Dp parts and rods (6mm MS) (uh pls dont hurt urself with the rods , they are poky) , and test that the rods spin properly (u can only test this if u build 2 edge cells) , the ball moves and the spring returns everything to its original position before building all 100 cells, otherwise ull be left with 100 not working ones so dont slime me out. Then assemble the remaining units and mount the internals directly onto the frame (its a lot of piping). Install the top frame (do this last otherwise it will be too rigid) , long rods, pneumatic pipes, pumps, pressure sensors, motors and controllers according to CAD and wiring diagram. Set up the cams with ArUco markers for calibration (u can use any 2 cameras, i used an iPad and a phone), YOLOv11 for object detection and the rest of the software from the repo so we can track objects and project boxes, arrows and instructions onto the workspace, also u would have to put ur ai key to use the ai features. The projector uses a 50W COB LED, condenser lens, tablet LCD, collector lens and projector lens, so cooling is VERY important unless u want some tasty melted plastic. Add the Arduino Uno touchscreen control panel, to finish it off install the acrylic panels after the electronics are in place to make it look beautiful , put it in the case , and once all 4 parts work individually, connect the full system, calibrate it. ENJOY!
+
 if u want in a bit more detail pls read https://github.com/Daksh-Saksena/Better_Desk/blob/main/docs/How_To_Assemble%3F.md
 
 ---
