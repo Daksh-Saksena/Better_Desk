@@ -76,7 +76,6 @@ if u want in a bit more detail pls read https://github.com/Daksh-Saksena/Better_
 ---
 
 ## Full CAD Assembly of Desk
-![Desk](images/Desk.png)
 ![Desk_Top](images/Desk_top.png)
 ![Desk_Tubing](images/Desk_tubing.png)
 ![Tubing_Top](images/tubing_2.png)
@@ -87,7 +86,6 @@ if u want in a bit more detail pls read https://github.com/Daksh-Saksena/Better_
 
 ## Full CAD Assembley of Projector
 <img width="1912" height="1432" alt="image" src="https://github.com/user-attachments/assets/9c2ddf58-7d94-4004-8763-385ba87c8044" />
-<img width="1041" height="584" alt="image" src="https://github.com/user-attachments/assets/45d071b9-7d33-4abd-8f07-7d5058b6f934" />
 
 
 ---
