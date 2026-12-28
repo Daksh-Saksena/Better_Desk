@@ -1,30 +1,18 @@
-How to Use
-
-BetterDesk is designed to be used as an interactive computer-vision workbench. Once the software and required hardware are connected, position the cameras so that the working area of the desk
-is visible and place the ArUco markers around the workspace. The cameras provide the visual input used by the detection system, while the markers define the physical workspace and allow
-detected component positions to be mapped to locations on the desk.
+How to Use (written by tuff boi arpith)
 
 
-Start the BetterDesk software from the project environment and allow the camera feeds to initialise. The computer-vision pipeline continuously analyses the camera frames and searches for 
-supported electronic components using the trained YOLOv11 detection model. When a component is detected, BetterDesk places a bounding box around it and identifies the component. 
-The detection information can then be used by the rest of the system to understand what is currently on the workspace and where it is located.
-To inspect a component, point toward it within the camera's view. The interface can select the detected component and display an information panel containing its name, image, description,
-specifications, warnings, and examples of projects it can be used in. The visual interface also displays the current system status and processing FPS, while the bottom status bar provides
-feedback about what the system is currently doing. If the system is organising the workspace, the interface displays an “Organising Desk...” status.
-BetterDesk can also be interacted with using voice. Speak a question or command through the connected microphone and the voice system transcribes the speech before passing the text
-along with the detected workspace information to the AI system. This allows the user to ask about components or the current workspace without having to manually identify every part. 
-Responses can then be returned through the voice interface. There is also another way, that is through gestures. The user can display simple hand gestures like the peace sign, the devil horns sign, etc, which perform tasks like re-organising the workspace, moving objects, etc. 
-For physical workspace interaction, the detected component coordinates are converted into desk-space positions using the camera calibration and ArUco reference points. These coordinates are
-intended to allow BetterDesk to determine where objects are located and provide instructions for where they should be placed. The programmable desk mechanism can then move its individual ball
-units using the X/Y motion system. The physical system uses an ESP32 to control the motors and pressure system, allowing objects on the workspace to be moved across the desk.
-The projection system is used to extend the computer-vision interface onto the physical workspace. Once the projector is connected and calibrated, visual information such as bounding boxes,
-arrows, labels, and placement instructions can be projected directly onto the desk rather than requiring the user to constantly look at a separate screen. The projection subsystem contains
-the ArUco calibration helper, overlay manager, renderer, and server components used to create and manage these projected overlays.
+BetterDesk works like an AI powered workbench for all tinkerers, powered by computer vision, advanced motion technology, and Artificial Intelligence. First, you hook up the software and the hardware that it needs. Then you set the cameras up at 2 different spots so they can see the desk area clearly. Then, put the ArUco markers around the workspace. The cameras send in what they see, and the detection system uses it. The markers give the system a map of the workspace. That way, it can link where it spots a component to a spot on the desk.
+Open the BetterDesk software from the project setup and set up the camera feed. The computer vision process keeps looking at the camera frames. It hunts for parts it has learned to spot, using the trained YOLOv11 object detection model. When a part shows up, BetterDesk draws a box around it and it tells you what the part is. The rest of the system can then use that detection data, for moving parts, finding and projecting tutorials, etc. This way it knows what is on the workspace and where each item sits.
+If you want to check a part, just point to it with your finger. The interface will pick up the detected part. It shows a panel with the parts name, a picture, a description, its specs, any warnings and examples of projects that use it. The screen also shows the systems status and the processing FPS. The bar at the bottom tells you what the system is doing now. When the system is tidying the workspace, the interface shows an "Organising Desk…" message. 
+BetterDesk also lets you use your voice. Say a question or command into the microphone. The voice system writes down what you say. Then it sends that text, along with the workspace data the system has found, to the AI system.
+You can also ask about parts or the current workspace without pointing out each piece. The system can answer through the voice interface. You can also use gestures. You can make hand signs, like the peace sign or the ‘devil horns’ sign. These signs set off actions like tidying the workspace or moving objects.
+To interact with the workspace, the coordinates of each detected part are turned into desk-space positions. The system uses camera calibration and the ArUco markers to do this. These coordinates let BetterDesk know where each object sits and where each object should go. The programmable desk can then move each of its ball units using the X/Y motion system. The physical system uses an ESP32 chip to run the motors and the pressure system. This lets the desk move objects across the workspace.
+The projection system projects parts of the interface onto the workspace. After you connect and calibrate the projector, the system can shine cues like boxes, arrows, labels and placement instructions onto the desk. This means you do not have to keep looking at a screen. The projection subsystem includes an ArUco calibration helper, an overlay manager, a renderer and a server. These parts manage the projected overlays.
 
-A typical BetterDesk session therefore follows this workflow:
+A usual BetterDesk session SHUD tend to follow this workflow:
 
 Prepare the workspace
-           
+
 Start the software
 
 Place components on the desk
@@ -39,6 +27,6 @@ Follow visual guidance
 
 Organise the workspace
 
-Build and interact
+Build and Interact.
 
-The repository represents an actively developed prototype, so not every part of the complete physical system is necessarily required or operational at the same time. The software is divided into separate components for detection, UI rendering, voice interaction, projection, and model training. The physical desk, projector, and control-panel systems are developed as separate subsystems and can be integrated progressively as the hardware is completed.
+or atleast thats how we hope it works.
