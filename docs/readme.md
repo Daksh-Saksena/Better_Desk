@@ -78,6 +78,9 @@ if u want in a bit more detail pls read https://github.com/Daksh-Saksena/Better_
 ## Full CAD Assembly of Desk
 ![Desk](images/Desk.png)
 ![Desk_Top](images/Desk_top.png)
+![Desk_Tubing](images/Desk_tubing.png)
+![Tubing_Top](images/tubing_2.png)
+![Tubing_Bottom](images/tubing_3.png)
 
 ---
 
