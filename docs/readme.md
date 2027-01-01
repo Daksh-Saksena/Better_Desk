@@ -1,4 +1,4 @@
-REVIEWER NOTE: PLEASE read the final journal as it contains a lot of clarification
+REVIEWER NOTE: PLEASE read the clarifcation journal as it contains a lot of clarification
 
 # BetterDesk
 
@@ -41,6 +41,9 @@ Ok so this is the part that makes the entire project smart. We use 2 cameras -> 
 After getting these pics, we trained a big YOLOv11 model on approximately 4000 pictures of manually annotated electric component pics, by doing this the we find the position of the electric components on the desk as it gives cords relative to the camera visible area. So as we place 4 Araku markers around the corners with some simple subtraction it knows the exact position. All of this with the image is sent to a GPT4o api call. It identifies whats generally happening and then we pair this with our voice assistant which is just a simple open AI whispr transcriber which sends the text to the same APi call and then the response is said outloud by elevenLabs.
 
 BUT the main thing is since we have the position of the components we can draw bounding boxes around them and then draw boxes arrows and text to where the component should be placed/ already is placed and other instructions. Also i plan to implement a feature such that the AI can look up guides and show part of the website but before that i want the projector working first as it would be much easier to know where/when/how to place the instructions. SO all of this is planned to run on the main raspberry pi 5
+
+
+UPDATE: WE ALSO ADDED CODE FOR THE ARDUINO , THE ESP's AND SOME THAT WILL RUN ON THE PI
 
 ---
 
