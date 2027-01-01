@@ -1,2 +1,2 @@
 *.stl filter=lfs diff=lfs merge=lfs -text
-Desk_cad/*.f3d filter=lfs diff=lfs merge=lfs -text
+CAD/Desk_cad/*.f3d filter=lfs diff=lfs merge=lfs -text

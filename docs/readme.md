@@ -71,7 +71,6 @@ The entire 10x10 mechanism is supported by a  HUGE AND STRONG  10x10 mm aluminiu
 
 Ok so for some basic controls like controlling volume and switching between modes. We are going to build a small control panel which will connect directly to the raspberry pi. Its made up of a touch sensor layer + the LCD screen from my ender3 + arduino uno.
 
-
 ---
 
 # How to assemble?

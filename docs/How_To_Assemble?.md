@@ -161,7 +161,7 @@ It uses:
 - 3.5 inch 4 wire resistive touchscreen
 - TSC2046 touch controller (needed for the above)
 
-Mount the touchscreen over the display and connect the touch controller to the Arduino.
+Mount the touchscreen on the 3dp part by sliding it in,  put the ender display from below and push it so it fits snug, then connect the touch ribbon cable to thetouch controller to the Arduino and the ender display to the arduino according to the wiring diagram, connect the arduino to the pi with any cable, (USB works)
 
 The Arduino handles the control panel and communicates with the Pi.
 
