@@ -112,7 +112,7 @@ if u want in a bit more detail pls read https://github.com/Daksh-Saksena/Better_
   <img src="images/software2.png" width="45%" />
 </p>
 
----| Item | Specific part | Unit Price (inr) | Quantity | Total Price ₹ | Total Price $ | URL | Running Total ₹ | Running Total $ |
+| Item | Specific part | Unit Price (inr) | Quantity | Total Price ₹ | Total Price $ | URL | Running Total ₹ | Running Total $ |
 |---|---|---|---|---|---|---|---|---|
 | Balls | Polypropylene Balls (100 pieces) | ₹399.00 | 1 | ₹399.00 | $4.26 | https://www.amazon.in/EEOVEE-Yellow-Plastic-BPA-Free-Non-Toxic/dp/B0GTV7WTRD?th=1 | ₹399.00 | $4.26 |
 | Rollers | 6mm MS rods (1 meter) | ₹45.00 | 80 | ₹3,600.00 | $38.46 | Local Supplier | ₹3,999.00 | $42.72 |
